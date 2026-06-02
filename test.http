@@ -1,0 +1,7 @@
+POST http://localhost:5159/check-risk
+Content-Type: application/json
+
+    {
+      "name": "大三",
+      "behavior": "今天突然從海外不明帳戶匯入500 萬台幣，且無法說明資金來源。"
+    }

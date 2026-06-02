@@ -1,0 +1,4 @@
+## [.NET Core 忽略設定]
+bin/
+obj/
+/Properties/launchSettings.json
